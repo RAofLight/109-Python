@@ -30,9 +30,9 @@ print(f"My name is {name} and I am {age} years old")
 
 # Data types with Type()
 print(type(name)) # <class 'str'>
-print(type(43))
-print(type(27.99))
-print(type(False))
+print(type(43)) # <class 'int'>
+print(type(27.99)) # <class 'float'>
+print(type(False)) # <class 'bool'>
 
 # input()
 value1 = int(input("Enter the first value: "))
